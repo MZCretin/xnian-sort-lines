@@ -1,0 +1,14 @@
+{
+  "reset": "Reset",
+  "actionMode": "Mode",
+  "asc": "Alphabetical",
+  "desc": "Descending",
+  "length": "Shortest first",
+  "ignore": "Ignore case",
+  "source": "Input",
+  "result": "Result",
+  "copy": "Copy",
+  "copied": "Copied",
+  "manual": "Select and copy",
+  "error": "Check the input and try again."
+}
